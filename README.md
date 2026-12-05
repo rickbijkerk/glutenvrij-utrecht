@@ -50,3 +50,7 @@ Let bij elke update op:
 - **Reviews op Find Me Gluten Free** noemen soms plekken die niet in de stadslijsten staan (Dikke Dries, Toko Pedis).
 
 Bronnen die goed werkten: eigen websites en menukaarten, Find Me Gluten Free (stadslijsten), ikbenglutenvrij.nl, ookeenoliebol.nl, vorascan.nl, indebuurt.nl, beaufood.nl, vafoods.eu (verkooppunten), maakhetglutenvrij.nl, HappyCow, spinach.guide.
+
+## Snacklab (lokaal)
+
+`prive/` is een aparte, private repository en staat niet op GitHub Pages. Start de server vanuit de projectmap en open http://localhost:8000/prive/ voor de prijsvergelijking per stuk en per 100 g, en de weergave per webshop met verzendkosten.
