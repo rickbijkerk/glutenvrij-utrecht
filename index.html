@@ -53,9 +53,8 @@ h2{font:600 22px/1.2 Fraunces,Georgia,serif;margin:8px 0 12px}
 .warn{color:var(--crust);font-size:14px;margin-top:6px}
 .src{font-size:13px;color:var(--muted);margin-top:6px}.src a{color:inherit}
 .empty{color:var(--muted)}
-.shop{border-collapse:collapse;width:100%;margin-bottom:8px}.shop th,.shop td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}.shop .pr{text-align:right;white-space:nowrap;font-weight:600}.shop h3{margin:18px 0 4px;font-size:17px}.lok{color:var(--free);font-weight:600;font-size:13px}
 footer{color:var(--muted);font-size:13px;padding:0 max(4vw,14px) 30px;max-width:1240px;margin:auto}
-@media(max-width:600px){.shop thead{display:none}.shop tr{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.shop td{border:0;padding:1px 0}.shop td:nth-child(1){grid-row:1;grid-column:1}.shop td.pr{grid-row:1;grid-column:2}.shop td:nth-child(2),.shop td:nth-child(3){grid-column:1/-1;color:var(--muted);font-size:14px}.shop td:empty{display:none}.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.chip{flex:none}#map{height:52vh}}
+@media(max-width:600px){.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.chip{flex:none}#map{height:52vh}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 </style>
 </head>
@@ -78,7 +77,6 @@ footer{color:var(--muted);font-size:13px;padding:0 max(4vw,14px) 30px;max-width:
   <section id="tempSec"><h2>Tijdelijk te krijgen</h2><div class="temps" id="temps"></div></section>
   <h2 id="cnt">Plekken</h2>
   <div class="list" id="list"></div>
-  <section id="shopSec" hidden><h2 style="margin-top:34px">Webshops &amp; supermarkt</h2><p class="src" id="shopLet"></p><div id="shops"></div></section>
 </main>
 <footer>Groene stempel: alles is glutenvrij. Bruine stempel: er zijn glutenvrije opties. Een roze rand betekent een tijdelijke actie. Een vage stempel: de bron is oud of onzeker. Check bij twijfel even de website.</footer>
 <script src="vendor/leaflet.js"></script>
@@ -149,12 +147,6 @@ fetch('data/plekken.json').then(r=>r.json()).then(data=>{
     markers[p.id]=L.marker([p.lat,p.lon],{icon:L.divIcon({className:'',html:`<div class="${cls}"></div>`,iconSize:[22,22],iconAnchor:[11,11]}),title:p.naam}).bindPopup(popup(p));
   }
   render();
-  fetch('data/webshops.json').then(r=>r.json()).then(w=>{
-    const groups=[...new Set(w.producten.map(x=>x.product))];
-    document.getElementById('shopLet').textContent=w.let;
-    document.getElementById('shops').innerHTML=groups.map(g=>`<h3>${esc(g)}</h3><table class="shop"><thead><tr><th>Winkel</th><th>Hoeveel</th><th>Info</th><th class="pr">Prijs</th></tr></thead><tbody>${w.producten.filter(x=>x.product===g).map(x=>`<tr><td><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.winkel)}</a>${x.lokaal?' <span class="lok">in Utrecht</span>':''}</td><td>${esc(x.per)}</td><td>${esc(x.info)}</td><td class="pr">${esc(x.prijs)}</td></tr>`).join('')}</tbody></table>`).join('');
-    document.getElementById('shopSec').hidden=false;
-  }).catch(()=>{});
 }).catch(()=>{document.getElementById('list').innerHTML='<p class="empty">Kon data/plekken.json niet laden. Start de pagina via een lokale server (zie README).</p>'});
 }
 </script>
