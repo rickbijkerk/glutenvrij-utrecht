@@ -1,3 +1,5 @@
 *.zip
 .DS_Store
 OVERDRACHT.md
+prive/
+.playwright-mcp/
