@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glutenvrij Utrecht</title>
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap">
+<style>
+/*
+VOICE: persoonlijk, warm, snel: een spiekbriefje voor als je trek hebt
+IDEA: een bakkerszakje met stempels: plekken zijn stempels op de stadskaart
+PICTURE: de kaart zelf, groot bovenaan, met gekleurde stempels per niveau
+COLOUR and TYPE: wit + korstbruin, diepgroen voor 100% glutenvrij, magenta voor tijdelijk; Fraunces + Inter
+LAYOUT: titel + filters, kaart, strook "tijdelijk", lijst; op telefoon gestapeld
+*/
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#15130f);--ink:light-dark(#1d1a16,#f3eee6);--muted:light-dark(#6b625a,#a99f94);
+  --line:light-dark(#ebe4da,#2c2822);--card:light-dark(#faf7f2,#1d1a15);
+  --crust:light-dark(#b8571a,#e08a4c);--free:light-dark(#0f6b5c,#4cc2a8);--temp:light-dark(#c4106f,#f25aa8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+header{padding:16px max(4vw,14px) 10px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:end;justify-content:space-between}
+h1{font:600 clamp(26px,5vw,38px)/1.05 Fraunces,Georgia,serif;margin:0;color:var(--crust)}
+.sub{color:var(--muted);font-size:14px;margin:4px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 max(4vw,14px) 12px}
+.chip{font:500 15px Inter,sans-serif;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip.free[aria-pressed=true]{background:var(--free);border-color:var(--free);color:#fff}
+.chip.temp[aria-pressed=true]{background:var(--temp);border-color:var(--temp);color:#fff}
+.chip:focus-visible{outline:3px solid var(--crust);outline-offset:2px}
+#map{height:min(58vh,560px);border-block:1px solid var(--line)}
+.leaflet-container{font:14px Inter,sans-serif}
+.pin{width:22px;height:22px;border-radius:50%;border:3px solid #fff;box-shadow:0 1px 4px #0006;background:var(--crust)}
+.pin.free{background:var(--free)}.pin.temp{outline:3px solid var(--temp);outline-offset:1px}
+.pin.low{opacity:.6}
+main{padding:18px max(4vw,14px) 40px;max-width:1240px;margin:auto}
+h2{font:600 22px/1.2 Fraunces,Georgia,serif;margin:8px 0 12px}
+.temps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px;margin-bottom:26px}
+.t{border:2px solid var(--temp);border-radius:14px;padding:12px 14px;cursor:pointer;background:var(--bg)}
+.t b{display:block}.t .when{color:var(--temp);font-weight:600;font-size:14px}
+.t.closed{border-style:dashed;opacity:.75}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:10px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;cursor:pointer}
+.c:hover,.t:hover{border-color:var(--crust)}
+.c h3{margin:0;font-size:17px}.c .ad{color:var(--muted);font-size:14px}
+.c p{margin:6px 0 0;font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
+.tag{font-size:13px;padding:2px 8px;border-radius:6px;background:var(--line)}
+.tag.free{background:var(--free);color:#fff}.tag.new{background:var(--crust);color:#fff}.tag.temp{background:var(--temp);color:#fff}
+.warn{color:var(--crust);font-size:14px;margin-top:6px}
+.src{font-size:13px;color:var(--muted);margin-top:6px}.src a{color:inherit}
+.empty{color:var(--muted)}
+.shop{border-collapse:collapse;width:100%;margin-bottom:8px}.shop th,.shop td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}.shop .pr{text-align:right;white-space:nowrap;font-weight:600}.shop h3{margin:18px 0 4px;font-size:17px}.lok{color:var(--free);font-weight:600;font-size:13px}
+footer{color:var(--muted);font-size:13px;padding:0 max(4vw,14px) 30px;max-width:1240px;margin:auto}
+@media(max-width:600px){.shop thead{display:none}.shop tr{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.shop td{border:0;padding:1px 0}.shop td:nth-child(1){grid-row:1;grid-column:1}.shop td.pr{grid-row:1;grid-column:2}.shop td:nth-child(2),.shop td:nth-child(3){grid-column:1/-1;color:var(--muted);font-size:14px}.shop td:empty{display:none}.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.chip{flex:none}#map{height:52vh}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Glutenvrij Utrecht</h1><p class="sub">Ontbijt, lunch en snacks · <span id="upd"></span></p></div>
+  <button class="chip" id="me" type="button">Mijn locatie</button>
+</header>
+<div class="chips" id="chips">
+  <button class="chip" data-cat="ontbijt" aria-pressed="false">Ontbijt</button>
+  <button class="chip" data-cat="lunch" aria-pressed="false">Lunch</button>
+  <button class="chip" data-cat="snack" aria-pressed="false">Snack &amp; zoet</button>
+  <button class="chip" data-cat="bakker" aria-pressed="false">Bakker</button>
+  <button class="chip free" data-f="free" aria-pressed="false">100% glutenvrij</button>
+  <button class="chip temp" data-f="temp" aria-pressed="false">Tijdelijk</button>
+  <button class="chip" data-f="sure" aria-pressed="false">Alleen betrouwbare bronnen</button>
+</div>
+<div id="map" role="region" aria-label="Kaart"></div>
+<main>
+  <section id="tempSec"><h2>Tijdelijk te krijgen</h2><div class="temps" id="temps"></div></section>
+  <h2 id="cnt">Plekken</h2>
+  <div class="list" id="list"></div>
+  <section id="shopSec" hidden><h2 style="margin-top:34px">Webshops &amp; supermarkt</h2><p class="src" id="shopLet"></p><div id="shops"></div></section>
+</main>
+<footer>Groene stempel: alles is glutenvrij. Bruine stempel: er zijn glutenvrije opties. Een roze rand betekent een tijdelijke actie. Een vage stempel: de bron is oud of onzeker. Check bij twijfel even de website.</footer>
+<script src="vendor/leaflet.js"></script>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const d=new Date(),today=`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const fmt=s=>{const [y,m,dd]=s.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString('nl-NL',{day:'numeric',month:'long'})};
+const CAT={ontbijt:'Ontbijt',lunch:'Lunch',snack:'Snack & zoet',bakker:'Bakker'};
+const state={cats:new Set(),free:false,temp:false,sure:false};
+let P=[],markers={};
+const map=L.map('map',{zoomControl:true}).setView([52.0907,5.1214],14);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(map);
+const weekAgo=(()=>{const w=new Date(Date.now()-7*864e5);return `${w.getFullYear()}-${pad(w.getMonth()+1)}-${pad(w.getDate())}`})();
+const isNew=p=>!!(p.toegevoegd&&p.toegevoegd>=weekAgo);
+const activeTemps=p=>(p.tijdelijk||[]).filter(t=>t.tot>=today&&t.van<=today);
+function visible(p){
+  if(state.cats.size&&!p.cats.some(c=>state.cats.has(c)))return false;
+  if(state.free&&p.niveau!=='100')return false;
+  if(state.temp&&!activeTemps(p).length)return false;
+  if(state.sure&&p.zekerheid==='laag')return false;
+  return true;
+}
+function popup(p){
+  const t=activeTemps(p).map(t=>`<div style="color:#c4106f;margin-top:6px"><b>Tijdelijk:</b> ${esc(t.wat)}</div>`).join('');
+  return `<b>${esc(p.naam)}</b><br><span style="color:#777">${esc(p.adres)}</span><div style="margin-top:4px">${esc(p.wat)}</div>${t}`;
+}
+function render(){
+  const vis=P.filter(visible);
+  for(const p of P){const m=markers[p.id];if(vis.includes(p))m.addTo(map);else m.remove()}
+  document.getElementById('cnt').textContent=`${vis.length} plekken`;
+  document.getElementById('list').innerHTML=vis.length?vis.map(p=>{
+    const at=activeTemps(p);
+    return `<article class="c" data-id="${esc(p.id)}" tabindex="0">
+      <h3>${esc(p.naam)}</h3><div class="ad">${esc(p.adres)}${p.benadering?' · locatie bij benadering':''}</div>
+      <p>${esc(p.wat)}</p>${p.let?`<div class="warn">${esc(p.let)}</div>`:''}
+      <div class="tags">${isNew(p)?'<span class="tag new">Nieuw</span>':''}${p.niveau==='100'?'<span class="tag free">100% glutenvrij</span>':''}${at.length?'<span class="tag temp">Tijdelijk</span>':''}${p.cats.map(c=>`<span class="tag">${esc(CAT[c]||c)}</span>`).join('')}</div>
+      <div class="src">Bron: ${p.bronnen.map(b=>`<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.label)}</a>`).join(', ')} · zekerheid ${esc(p.zekerheid)}</div>
+    </article>`}).join(''):'<p class="empty">Niets gevonden met deze filters.</p>';
+  const isClosed=t=>!!(t.bestellenTot&&t.bestellenTot<today);
+  const temps=vis.flatMap(p=>activeTemps(p).map(t=>({p,t}))).sort((a,b)=>isClosed(a.t)-isClosed(b.t)||a.t.tot.localeCompare(b.t.tot));
+  document.getElementById('tempSec').hidden=!temps.length;
+  document.getElementById('temps').innerHTML=temps.map(({p,t})=>{
+    const closed=t.bestellenTot&&t.bestellenTot<today;
+    return `<div class="t${closed?' closed':''}" data-id="${esc(p.id)}" tabindex="0"><span class="when">${closed?'Bestellen gesloten':'t/m '+esc(fmt(t.tot))}</span><b>${esc(t.wat)}</b><span>${esc(p.naam)}</span><div class="src">${esc(t.info)} <a href="${esc(t.url)}" target="_blank" rel="noopener">Meer info</a></div></div>`}).join('');
+}
+function focus(id){const p=P.find(x=>x.id===id);if(!p)return;map.flyTo([p.lat,p.lon],17);markers[id].openPopup();document.getElementById('map').scrollIntoView({behavior:'smooth'})}
+document.addEventListener('click',e=>{
+  if(e.target.closest('a'))return;
+  const card=e.target.closest('[data-id]');if(card)return focus(card.dataset.id);
+  const b=e.target.closest('#chips .chip');if(!b)return;
+  if(b.dataset.cat){state.cats.has(b.dataset.cat)?state.cats.delete(b.dataset.cat):state.cats.add(b.dataset.cat)}
+  else state[b.dataset.f]=!state[b.dataset.f];
+  b.setAttribute('aria-pressed',b.dataset.cat?state.cats.has(b.dataset.cat):state[b.dataset.f]);
+  render();
+});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'){const c=e.target.closest('[data-id]');if(c)focus(c.dataset.id)}});
+document.getElementById('me').addEventListener('click',()=>{
+  if(!navigator.geolocation)return;
+  navigator.geolocation.getCurrentPosition(pos=>{const ll=[pos.coords.latitude,pos.coords.longitude];L.circleMarker(ll,{radius:8,color:'#2563eb',fillOpacity:.8}).addTo(map);map.flyTo(ll,16)},()=>{document.getElementById('me').textContent='Locatie niet beschikbaar'});
+});
+fetch('data/plekken.json').then(r=>r.json()).then(data=>{
+  P=data.plekken.sort((a,b)=>(b.niveau==='100')-(a.niveau==='100')||a.naam.localeCompare(b.naam));
+  document.getElementById('upd').textContent='bijgewerkt '+fmt(data.bijgewerkt);
+  for(const p of P){
+    const cls=['pin',p.niveau==='100'?'free':'',activeTemps(p).length?'temp':'',p.zekerheid==='laag'?'low':''].join(' ');
+    markers[p.id]=L.marker([p.lat,p.lon],{icon:L.divIcon({className:'',html:`<div class="${cls}"></div>`,iconSize:[22,22],iconAnchor:[11,11]}),title:p.naam}).bindPopup(popup(p));
+  }
+  render();
+  fetch('data/webshops.json').then(r=>r.json()).then(w=>{
+    const groups=[...new Set(w.producten.map(x=>x.product))];
+    document.getElementById('shopLet').textContent=w.let;
+    document.getElementById('shops').innerHTML=groups.map(g=>`<h3>${esc(g)}</h3><table class="shop"><thead><tr><th>Winkel</th><th>Hoeveel</th><th>Info</th><th class="pr">Prijs</th></tr></thead><tbody>${w.producten.filter(x=>x.product===g).map(x=>`<tr><td><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.winkel)}</a>${x.lokaal?' <span class="lok">in Utrecht</span>':''}</td><td>${esc(x.per)}</td><td>${esc(x.info)}</td><td class="pr">${esc(x.prijs)}</td></tr>`).join('')}</tbody></table>`).join('');
+    document.getElementById('shopSec').hidden=false;
+  }).catch(()=>{});
+}).catch(()=>{document.getElementById('list').innerHTML='<p class="empty">Kon data/plekken.json niet laden. Start de pagina via een lokale server (zie README).</p>'});
+}
+</script>
+</body>
+</html>

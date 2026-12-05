@@ -1,0 +1,979 @@
+{
+ "bijgewerkt": "2026-12-05",
+ "plekken": [
+  {
+   "id": "koffieboontje",
+   "naam": "'t Koffieboontje",
+   "adres": "Oudegracht 92",
+   "lat": 52.09383,
+   "lon": 5.11695,
+   "cats": [
+    "snack"
+   ],
+   "niveau": "opties",
+   "wat": "Glutenvrije (vegan) taartjes en zoetigheid to go.",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht/breakfast"
+    }
+   ]
+  },
+  {
+   "id": "30ml",
+   "naam": "30ml Leidsche Rijn",
+   "adres": "Grauwaartsingel 370",
+   "lat": 52.09678,
+   "lon": 5.06289,
+   "cats": [
+    "ontbijt",
+    "lunch"
+   ],
+   "niveau": "opties",
+   "wat": "Sandwiches en toast op glutenvrij brood, glutenvrije desserts.",
+   "zekerheid": "laag",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht/cafes"
+    }
+   ]
+  },
+  {
+   "id": "30ml-vredenburg",
+   "naam": "30ML Vredenburg",
+   "adres": "Vredenburg 23",
+   "lat": 52.09321,
+   "lon": 5.11376,
+   "cats": [
+    "ontbijt",
+    "lunch"
+   ],
+   "niveau": "opties",
+   "wat": "Tosti's op glutenvrij brood (bereid op bakpapier). De açaibowl kan sporen bevatten.",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free (review okt 2026)",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht"
+    }
+   ],
+   "toegevoegd": "2026-12-04"
+  },
+  {
+   "id": "anna",
+   "naam": "ANNA Pancakes",
+   "adres": "Lichte Gaard 2",
+   "lat": 52.0904,
+   "lon": 5.12065,
+   "cats": [
+    "ontbijt",
+    "lunch"
+   ],
+   "niveau": "opties",
+   "wat": "Glutenvrije pannenkoeken en brood, aparte glutenvrije kaart.",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht/breakfast"
+    }
+   ]
+  },
+  {
+   "id": "bagels-beans",
+   "naam": "Bagels & Beans Mariaplaats",
+   "adres": "Mariaplaats 48",
+   "lat": 52.08939,
+   "lon": 5.11809,
+   "cats": [
+    "ontbijt",
+    "lunch",
+    "snack"
+   ],
+   "niveau": "opties",
+   "wat": "Glutenvrije bagels en glutenvrije pecan pie. Ze vragen naar allergie en kruisbesmetting.",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht/breakfast"
+    }
+   ]
+  },
+  {
+   "id": "bakkerswinkel",
+   "naam": "Bakkerswinkel",
+   "adres": "Wittevrouwenstraat 2",
+   "lat": 52.09507,
+   "lon": 5.12477,
+   "cats": [
+    "ontbijt",
+    "lunch",
+    "bakker"
+   ],
+   "niveau": "opties",
+   "wat": "Glutenvrij brood en sandwiches op verzoek. Glutenvrije high tea samen met Rose & Vanilla.",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht/cafes"
+    }
+   ]
+  },
+  {
+   "id": "biltstraat85",
+   "naam": "Biltstraat85",
+   "adres": "Biltstraat 85",
+   "lat": 52.09514,
+   "lon": 5.13029,
+   "cats": [
+    "bakker",
+    "snack",
+    "ontbijt"
+   ],
+   "niveau": "100",
+   "wat": "Afhaalpunt van drie glutenvrije bakkers: zuurdesembrood, croissants, kaasstengels, appelflappen. Online bestellen, wekelijks ophalen.",
+   "zekerheid": "hoog",
+   "bronnen": [
+    {
+     "label": "Eigen website",
+     "url": "https://www.biltstraat85.nl/"
+    }
+   ],
+   "tijdelijk": [
+    {
+     "wat": "Glutenvrije oliebollen met krenten (Petit Four), €11,50",
+     "van": "2026-11-01",
+     "tot": "2026-12-31",
+     "bestellenTot": "2026-11-28",
+     "info": "Bestellen kon t/m 28 november, ophalen op 31 december.",
+     "url": "https://www.biltstraat85.nl/products/glutenvrije-oliebollen"
+    },
+    {
+     "wat": "Glutenvrije kruidnoten, €5,95",
+     "van": "2026-11-01",
+     "tot": "2026-12-06",
+     "info": "In het tijdelijke assortiment.",
+     "url": "https://www.biltstraat85.nl/"
+    }
+   ]
+  },
+  {
+   "id": "brandstof",
+   "naam": "Brandstof Lunchroom",
+   "adres": "Amsterdamsestraatweg 314",
+   "lat": 52.10184,
+   "lon": 5.09774,
+   "cats": [
+    "lunch"
+   ],
+   "niveau": "opties",
+   "wat": "Glutenvrije broodjes.",
+   "zekerheid": "laag",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht/cafes"
+    }
+   ]
+  },
+  {
+   "id": "broei",
+   "naam": "BROEI",
+   "adres": "Oosterkade 24",
+   "lat": 52.07923,
+   "lon": 5.12327,
+   "cats": [
+    "ontbijt",
+    "lunch",
+    "snack"
+   ],
+   "niveau": "opties",
+   "wat": "Vegan ontbijt en lunch. Sandwiches op glutenvrij brood (tip: de carbonara-sandwich), wisselende glutenvrije taart.",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht/breakfast"
+    }
+   ]
+  },
+  {
+   "id": "buurten-gaard",
+   "naam": "Buurten in de Gaard",
+   "adres": "Troosterhof 4",
+   "lat": 52.10658,
+   "lon": 5.13619,
+   "benadering": true,
+   "cats": [
+    "lunch",
+    "ontbijt"
+   ],
+   "niveau": "opties",
+   "wat": "Glutenvrij brood en meerdere glutenvrije lunchopties.",
+   "zekerheid": "laag",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht/breakfast"
+    }
+   ]
+  },
+  {
+   "id": "jolide",
+   "naam": "Cafetaria Jolide",
+   "adres": "Rijnlaan 171",
+   "lat": 52.07002,
+   "lon": 5.11281,
+   "cats": [
+    "snack"
+   ],
+   "niveau": "opties",
+   "wat": "Glutenvrije friet en snacks van VA Foods: kroket, frikandel, kipnuggets, bamischijf, groentekroket.",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "VA Foods verkooppunten",
+     "url": "https://www.vafoods.eu/verkooppunten/cafetaria-en-snackkoerier-jolide-rijnlaan-utrecht/"
+    }
+   ],
+   "toegevoegd": "2026-12-04"
+  },
+  {
+   "id": "orloff",
+   "naam": "Café Orloff",
+   "adres": "Donkere Gaard 8",
+   "lat": 52.08986,
+   "lon": 5.12117,
+   "cats": [
+    "lunch"
+   ],
+   "niveau": "opties",
+   "wat": "Glutenvrij brood voor sandwiches. Staat niet op de kaart, gewoon vragen.",
+   "zekerheid": "laag",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht/cafes"
+    }
+   ]
+  },
+  {
+   "id": "spoorwegmuseum",
+   "naam": "Café Spoorwegmuseum",
+   "adres": "Maliebaanstation 16",
+   "lat": 52.08796,
+   "lon": 5.13108,
+   "cats": [
+    "lunch",
+    "snack"
+   ],
+   "niveau": "opties",
+   "wat": "Aparte frituur en glutenvrije broodjes (bijvoorbeeld met kippendij). Museumkaartje nodig.",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free (review okt 2026)",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht"
+    }
+   ],
+   "toegevoegd": "2026-12-04"
+  },
+  {
+   "id": "daens",
+   "naam": "Daen's",
+   "adres": "Korte Minrebroederstraat 13",
+   "lat": 52.09205,
+   "lon": 5.12014,
+   "benadering": true,
+   "cats": [
+    "snack"
+   ],
+   "niveau": "opties",
+   "wat": "Bekend om de glutenvrije chocoladetaart.",
+   "zekerheid": "laag",
+   "bronnen": [
+    {
+     "label": "Glutenvrij in Utrecht (2019)",
+     "url": "https://glutenvrijinutrecht.home.blog/koffie-glutenvrije-taart-utrecht/"
+    }
+   ]
+  },
+  {
+   "id": "hondekop",
+   "naam": "De Hondekop",
+   "adres": "Wisselstraat 7 (Zuilen)",
+   "lat": 52.10027,
+   "lon": 5.09551,
+   "cats": [
+    "lunch"
+   ],
+   "niveau": "opties",
+   "wat": "De meeste broodjes, salades en soepen kunnen glutenvrij.",
+   "zekerheid": "laag",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht"
+    }
+   ],
+   "toegevoegd": "2026-12-04"
+  },
+  {
+   "id": "keek",
+   "naam": "De Keuken van KEEK",
+   "adres": "Oudegracht 362",
+   "lat": 52.08462,
+   "lon": 5.12317,
+   "cats": [
+    "bakker",
+    "snack"
+   ],
+   "niveau": "opties",
+   "wat": "Biologische bakkerij met glutenvrij gebak, zoals de choco-dadelbar en brownies.",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht/bakeries"
+    }
+   ]
+  },
+  {
+   "id": "ontdekking",
+   "naam": "De Ontdekking",
+   "adres": "Voorstraat 110",
+   "lat": 52.09524,
+   "lon": 5.12321,
+   "cats": [
+    "ontbijt",
+    "lunch"
+   ],
+   "niveau": "opties",
+   "wat": "De meeste ontbijtgerechten bestel je ook glutenvrij. Ontbijtmenu tot 12:00, de ontbijtmuffin de hele dag.",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "indebuurt (jan 2026)",
+     "url": "https://indebuurt.nl/utrecht/eten-drinken/ontbijten-in-utrecht-9-x-plekken-waar-het-kan~324325/"
+    }
+   ]
+  },
+  {
+   "id": "dikke-dries",
+   "naam": "Dikke Dries Deli",
+   "adres": "Oudkerkhof 34",
+   "lat": 52.09197,
+   "lon": 5.12144,
+   "cats": [
+    "lunch"
+   ],
+   "niveau": "opties",
+   "wat": "Veel broodjes kunnen op een heel glutenvrij stokbrood, ook om mee te nemen. Staat niet op de kaart, gewoon vragen.",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free (review nov 2026)",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht"
+    }
+   ],
+   "toegevoegd": "2026-12-04"
+  },
+  {
+   "id": "flfl",
+   "naam": "FLFL",
+   "adres": "Servetstraat 10",
+   "lat": 52.09058,
+   "lon": 5.12086,
+   "cats": [
+    "lunch",
+    "snack"
+   ],
+   "niveau": "opties",
+   "wat": "Falafel. Van bijna alles een glutenvrije versie (wrap, salade, zoete-aardappelfriet), behalve de pita. Glutenvrije wrap +€1,50. Tweede vestiging op Utrecht Centraal (Stationspassage 7).",
+   "zekerheid": "hoog",
+   "bronnen": [
+    {
+     "label": "VoraScan (okt 2026)",
+     "url": "https://vorascan.nl/artikel/glutenvrij-uit-eten-utrecht/"
+    },
+    {
+     "label": "Annemieke glutenvrij",
+     "url": "https://annemiekeglutenvrij.nl/glutenvrij-utrecht/"
+    },
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht"
+    }
+   ]
+  },
+  {
+   "id": "flfl-centraal",
+   "naam": "FLFL Utrecht Centraal",
+   "adres": "Stationspassage 7",
+   "lat": 52.08961,
+   "lon": 5.10952,
+   "cats": [
+    "lunch",
+    "snack"
+   ],
+   "niveau": "opties",
+   "wat": "Falafel, 100% vegan. Van bijna alles een glutenvrije versie (wrap, salade, zoete-aardappelfriet), behalve de pita. In het station, dagelijks 11:30–20:00.",
+   "zekerheid": "hoog",
+   "bronnen": [
+    {
+     "label": "Eigen website",
+     "url": "https://flfl.nl/locaties/utrecht-centraal/"
+    },
+    {
+     "label": "VoraScan (okt 2026)",
+     "url": "https://vorascan.nl/artikel/glutenvrij-uit-eten-utrecht/"
+    }
+   ]
+  },
+  {
+   "id": "gys-asw",
+   "naam": "Gys Amsterdamsestraatweg",
+   "adres": "Amsterdamsestraatweg 113",
+   "lat": 52.09735,
+   "lon": 5.10607,
+   "cats": [
+    "lunch"
+   ],
+   "niveau": "100",
+   "wat": "100% glutenvrij. Vooral diner en high tea (op reservering), grote tuin.",
+   "zekerheid": "hoog",
+   "bronnen": [
+    {
+     "label": "Eigen website",
+     "url": "https://gysutrecht.nl/en/home/"
+    }
+   ]
+  },
+  {
+   "id": "gys-voorstraat",
+   "naam": "Gys Voorstraat",
+   "adres": "Voorstraat 77",
+   "lat": 52.09505,
+   "lon": 5.12255,
+   "cats": [
+    "lunch",
+    "ontbijt",
+    "snack"
+   ],
+   "niveau": "100",
+   "wat": "Hele kaart glutenvrij (en plantaardig). Lunch, koffie met gebak, glutenvrij brood. NCV-gecertificeerd.",
+   "zekerheid": "hoog",
+   "bronnen": [
+    {
+     "label": "Eigen website",
+     "url": "https://gysutrecht.nl/glutenvrij-restaurant/"
+    }
+   ],
+   "tijdelijk": [
+    {
+     "wat": "Glutenvrije oliebollen, €2 per stuk",
+     "van": "2026-11-30",
+     "tot": "2026-12-31",
+     "info": "Bestel vóór 16:00, de volgende werkdag ophalen (15:00–18:00). Geen ophalen in het weekend.",
+     "url": "https://gysutrecht.nl/oliebollen-bestellen-2026/"
+    }
+   ]
+  },
+  {
+   "id": "venezia",
+   "naam": "IJssalon Venezia",
+   "adres": "Oudegracht 105",
+   "lat": 52.09247,
+   "lon": 5.11659,
+   "cats": [
+    "snack"
+   ],
+   "niveau": "opties",
+   "wat": "Glutenvrije hoorntjes. Het personeel weet wat glutenvrij is.",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht"
+    }
+   ],
+   "toegevoegd": "2026-12-04"
+  },
+  {
+   "id": "jozef",
+   "naam": "Jozef Eten & Drinken",
+   "adres": "Mariaplaats 50",
+   "lat": 52.0895,
+   "lon": 5.11827,
+   "cats": [
+    "lunch"
+   ],
+   "niveau": "opties",
+   "wat": "Glutenvrije tosti's, broodjes en burgers.",
+   "zekerheid": "laag",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht/breakfast"
+    }
+   ]
+  },
+  {
+   "id": "keek-lunch",
+   "naam": "KEEK Lunchroom",
+   "adres": "Twijnstraat 23",
+   "lat": 52.08312,
+   "lon": 5.1233,
+   "cats": [
+    "lunch",
+    "snack"
+   ],
+   "niveau": "opties",
+   "wat": "Lunchroom met suiker-, gluten- en lactosevrije opties.",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "Explore Utrecht",
+     "url": "https://exploreutrecht.nl/experience-utrecht/taste-utrecht/koffie-to-go-utrecht/"
+    }
+   ]
+  },
+  {
+   "id": "kimmade",
+   "naam": "Kimmade Vietnamese Street Food",
+   "adres": "Mariastraat 2",
+   "lat": 52.09062,
+   "lon": 5.11723,
+   "cats": [
+    "lunch",
+    "snack"
+   ],
+   "niveau": "opties",
+   "wat": "Bijna alles is glutenvrij: pho, noedels, loempia's, pannenkoekjes.",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht"
+    }
+   ],
+   "toegevoegd": "2026-12-04"
+  },
+  {
+   "id": "kluts",
+   "naam": "KLUTS koffie & vegan bakkerij",
+   "adres": "Achter de Dom 6",
+   "lat": 52.09058,
+   "lon": 5.12311,
+   "cats": [
+    "snack",
+    "bakker",
+    "ontbijt"
+   ],
+   "niveau": "opties",
+   "wat": "Vegan bakkerij met glutenvrije koekjes, cheesecake en taart. Elke dag vanaf 10:00.",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht/bakeries"
+    }
+   ]
+  },
+  {
+   "id": "lifes-a-peach",
+   "naam": "Life's a Peach",
+   "adres": "Hardebollenstraat 9",
+   "lat": 52.09492,
+   "lon": 5.11951,
+   "cats": [
+    "ontbijt",
+    "lunch",
+    "snack",
+    "bakker"
+   ],
+   "niveau": "opties",
+   "wat": "Vegan bakkerij met focaccia. Glutenvrij zijn o.a. de farinata (kikkererwtenpannenkoek), de basque cheesecake en de rabarbertaart. Focaccia en croissants bevatten gluten. Di–zo 10:30–16:00.",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "Spinach (menu jul 2026)",
+     "url": "https://spinach.guide/venues/life-s-a-peach-78943/"
+    }
+   ],
+   "toegevoegd": "2026-12-04",
+   "let": "Sommige lijstjes noemen dit een glutenvrije bakkerij, maar volgens het menu bevat een deel gluten."
+  },
+  {
+   "id": "lorenzo",
+   "naam": "Lorenzo's IJssalon",
+   "adres": "Rijnlaan 29",
+   "lat": 52.07628,
+   "lon": 5.11403,
+   "cats": [
+    "snack"
+   ],
+   "niveau": "opties",
+   "wat": "IJssalon. Op de schermen staat per smaak of er gluten in kunnen zitten, er zijn glutenvrije hoorntjes. In de winter ook oliebollen.",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "Ik ben glutenvrij (nov 2026)",
+     "url": "https://ikbenglutenvrij.nl/glutenvrije-oliebollen/"
+    },
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht"
+    }
+   ],
+   "tijdelijk": [
+    {
+     "wat": "Glutenvrije oliebollen (uit de vriezer)",
+     "van": "2026-12-01",
+     "tot": "2026-12-31",
+     "info": "De glutenvrije komen uit de vriezer, dus niet direct ter plekke te eten. Even bellen of ze er zijn.",
+     "url": "https://ikbenglutenvrij.nl/glutenvrije-oliebollen/"
+    }
+   ]
+  },
+  {
+   "id": "lucas",
+   "naam": "Lucas",
+   "adres": "Wittevrouwenstraat 23",
+   "lat": 52.0949,
+   "lon": 5.12553,
+   "cats": [
+    "lunch",
+    "snack"
+   ],
+   "niveau": "opties",
+   "wat": "Taarten gluten- en lactosevrij, ook glutenvrije broodjes en tosti's.",
+   "let": "Website zegt nu 'open op basis van reservering'. Eerst checken.",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "Beaufood (2025)",
+     "url": "https://beaufood.nl/lekkerste-lunchplekken-utrecht/"
+    },
+    {
+     "label": "Eigen website",
+     "url": "https://lucasutrecht.nl/contact/"
+    }
+   ]
+  },
+  {
+   "id": "madame-cocos",
+   "naam": "Madame Cocos",
+   "adres": "Godebaldkwartier 90 (Hoog Catharijne)",
+   "lat": 52.09024,
+   "lon": 5.11264,
+   "cats": [
+    "snack"
+   ],
+   "niveau": "opties",
+   "wat": "Glutenvrije kokosgebakjes. Handig bij het station.",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht/bakeries"
+    }
+   ]
+  },
+  {
+   "id": "maracuya",
+   "naam": "Maracuyà",
+   "adres": "Oudegracht aan de Werf 247",
+   "lat": 52.08716,
+   "lon": 5.12154,
+   "cats": [
+    "snack",
+    "bakker"
+   ],
+   "niveau": "opties",
+   "wat": "Vegan patisserie in een werfkelder, de meeste taartjes en koekjes zijn glutenvrij.",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "HappyCow (reviews 2025–2026)",
+     "url": "https://www.happycow.net/reviews/maracuya-utrecht-333768"
+    },
+    {
+     "label": "Duurzamer030 (aug 2026)",
+     "url": "https://duurzamer030.nl/item/maracuya-patisserie/"
+    }
+   ],
+   "toegevoegd": "2026-12-04",
+   "let": "Alleen op zaterdag open (11:00–16:30)."
+  },
+  {
+   "id": "museumcafe",
+   "naam": "Museumcafé Centraal",
+   "adres": "Agnietenstraat 1 (ingang Nicolaaskerkhof)",
+   "lat": 52.08413,
+   "lon": 5.12652,
+   "cats": [
+    "lunch",
+    "snack"
+   ],
+   "niveau": "opties",
+   "wat": "Vegetarische lunch met veel glutenvrije opties, gebak van Rose & Vanilla. Lid van de Horeca Alliantie Glutenvrij. Di–zo 10:30–17:00, geen museumkaartje nodig.",
+   "zekerheid": "hoog",
+   "bronnen": [
+    {
+     "label": "Eigen website",
+     "url": "https://www.centraalmuseum.nl/en/plan-your-visit/museum-cafe-centraal"
+    }
+   ]
+  },
+  {
+   "id": "theo",
+   "naam": "Restaria Theo",
+   "adres": "Gangesdreef 110 (Overvecht)",
+   "lat": 52.12404,
+   "lon": 5.1044,
+   "cats": [
+    "snack"
+   ],
+   "niveau": "opties",
+   "wat": "Glutenvrije kroket en frikandel, apart gebakken. Di–za 12–21, zo 14–21.",
+   "zekerheid": "hoog",
+   "bronnen": [
+    {
+     "label": "Eigen website",
+     "url": "https://eetsalontheo.com/restaria-theo/"
+    }
+   ],
+   "toegevoegd": "2026-12-04"
+  },
+  {
+   "id": "loof",
+   "naam": "Restaurant LOOF",
+   "adres": "Domplein 8",
+   "lat": 52.09097,
+   "lon": 5.12113,
+   "cats": [
+    "lunch"
+   ],
+   "niveau": "opties",
+   "wat": "Bijna elk gerecht kan glutenvrij, behalve friet en pasta.",
+   "zekerheid": "laag",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht"
+    }
+   ],
+   "toegevoegd": "2026-12-04"
+  },
+  {
+   "id": "rose-vanilla",
+   "naam": "Rose & Vanilla",
+   "adres": "Amsterdamsestraatweg 13",
+   "lat": 52.09596,
+   "lon": 5.109,
+   "cats": [
+    "ontbijt",
+    "lunch",
+    "snack",
+    "bakker"
+   ],
+   "niveau": "100",
+   "wat": "Volledig glutenvrije patisserie en taartencafé. Taartjes (ook mini), brownies, cheesecake, soep en broodjes voor de lunch.",
+   "zekerheid": "hoog",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/biz/rose-and-vanilla/6455220546699264"
+    },
+    {
+     "label": "VoraScan (okt 2026)",
+     "url": "https://vorascan.nl/artikel/glutenvrij-uit-eten-utrecht/"
+    }
+   ]
+  },
+  {
+   "id": "soep-er",
+   "naam": "Soep-er",
+   "adres": "Vismarkt 16",
+   "lat": 52.09088,
+   "lon": 5.12045,
+   "cats": [
+    "lunch"
+   ],
+   "niveau": "opties",
+   "wat": "Drie wisselende soepen, de tomatensoep is er altijd.",
+   "zekerheid": "laag",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht/breakfast"
+    }
+   ]
+  },
+  {
+   "id": "teds",
+   "naam": "Teds All Day Brunch",
+   "adres": "Lichte Gaard 8",
+   "lat": 52.09017,
+   "lon": 5.12075,
+   "cats": [
+    "ontbijt",
+    "lunch"
+   ],
+   "niveau": "opties",
+   "wat": "Glutenvrij brood en sandwiches. Personeel weet welke sauzen glutenvrij zijn.",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht/breakfast"
+    }
+   ]
+  },
+  {
+   "id": "happiness",
+   "naam": "The Happiness Café",
+   "adres": "Voorstraat 20",
+   "lat": 52.09428,
+   "lon": 5.11909,
+   "cats": [
+    "ontbijt",
+    "lunch",
+    "snack"
+   ],
+   "niveau": "opties",
+   "wat": "Eigen bakkerij met ruim glutenvrij aanbod: pancakes, toast, flatbreads, bowls. Dagelijks open 08:30–17:00.",
+   "zekerheid": "hoog",
+   "bronnen": [
+    {
+     "label": "Eigen website",
+     "url": "https://www.thehappinesscafe.nl/utrecht"
+    }
+   ]
+  },
+  {
+   "id": "tijm",
+   "naam": "Tijm",
+   "adres": "Donkere Gaard 3",
+   "lat": 52.08998,
+   "lon": 5.12079,
+   "cats": [
+    "lunch",
+    "snack"
+   ],
+   "niveau": "opties",
+   "wat": "Op de kaart staat aangegeven wat glutenvrij is of kan: wraps, pita, brood, desserts.",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht/cafes"
+    }
+   ]
+  },
+  {
+   "id": "toko-pedis",
+   "naam": "Toko Pedis",
+   "adres": "Oudegracht 277",
+   "lat": 52.08637,
+   "lon": 5.1218,
+   "cats": [
+    "lunch"
+   ],
+   "niveau": "opties",
+   "wat": "Indische afhaal: van de 20 opties voor nasi rames bevat alleen de daging smoor gluten. Gefrituurde snacks beperkt. Wo–zo vanaf 15:00 (za 12:30).",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free (review nov 2026)",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht"
+    }
+   ],
+   "toegevoegd": "2026-12-04"
+  },
+  {
+   "id": "botanica",
+   "naam": "Tuincafé Botanica",
+   "adres": "Budapestlaan 17 (Botanische Tuinen)",
+   "lat": 52.08806,
+   "lon": 5.17026,
+   "cats": [
+    "lunch"
+   ],
+   "niveau": "opties",
+   "wat": "Glutenvrij brood voor de broodjes. Volgens een review 'het beste glutenvrije brood ooit'.",
+   "zekerheid": "laag",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht/cafes"
+    }
+   ]
+  },
+  {
+   "id": "van-schaik",
+   "naam": "Van Schaik Stroopwafels",
+   "adres": "Vredenburg 1",
+   "lat": 52.0929,
+   "lon": 5.11361,
+   "benadering": true,
+   "cats": [
+    "snack"
+   ],
+   "niveau": "opties",
+   "wat": "Apart verpakte glutenvrije stroopwafels.",
+   "zekerheid": "laag",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht/bakeries"
+    }
+   ]
+  },
+  {
+   "id": "vegitalian",
+   "naam": "Vegitalian",
+   "adres": "Schoutenstraat 17",
+   "lat": 52.09291,
+   "lon": 5.11931,
+   "cats": [
+    "ontbijt",
+    "lunch"
+   ],
+   "niveau": "opties",
+   "wat": "Bij bijna elk ontbijt- en brunchgerecht kan glutenvrij brood (toast, grilled cheese, Turkish eggs).",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "Menukaart (pdf)",
+     "url": "https://vegitalian.com/wp-content/uploads/2024/05/FOOD.pdf"
+    }
+   ]
+  },
+  {
+   "id": "xin-chao",
+   "naam": "Xin Chào",
+   "adres": "Voor Clarenburg 6",
+   "lat": 52.09077,
+   "lon": 5.11627,
+   "cats": [
+    "lunch"
+   ],
+   "niveau": "opties",
+   "wat": "Vietnamees: pho, rijstbowls en verse rolletjes glutenvrij. Gefrituurde loempia's gaan in dezelfde olie.",
+   "zekerheid": "midden",
+   "bronnen": [
+    {
+     "label": "Find Me Gluten Free",
+     "url": "https://www.findmeglutenfree.com/nl/utrecht"
+    }
+   ],
+   "toegevoegd": "2026-12-04"
+  }
+ ]
+}
